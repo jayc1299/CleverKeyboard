@@ -1,5 +1,11 @@
 # <img src="CleverKeyboard/Icons/CleverKeyboard.png" width="42" align="left"/> Clever Keyboard
 
+> **Maintained fork.** This is a security-focused fork of
+> [flostellbrink/CleverKeyboard](https://github.com/flostellbrink/CleverKeyboard) (MIT, last updated 2020).
+> It is being brought up to date on a supported .NET LTS with no third-party packages, no network access
+> and reproducible builds. Build from source or use the checksummed releases of this fork, not the
+> upstream binary. The original licence and credits are kept.
+
 This app is for everyone who uses keyboards with different layouts on windows.
 As you'll know windows won't remember what layout belongs to which keyboard.
 
